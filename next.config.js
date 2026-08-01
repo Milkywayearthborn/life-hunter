@@ -6,6 +6,7 @@ const nextConfig = {
   },
   basePath: '/life-hunter',
   assetPrefix: '/life-hunter',
+  trailingSlash: true,
 }
 
 module.exports = nextConfig
